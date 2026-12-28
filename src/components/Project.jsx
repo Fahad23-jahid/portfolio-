@@ -1,0 +1,55 @@
+const projects = [
+  {
+    id: 1,
+    name: "Bank Management System",
+    description: "A simple banking application using React.",
+    technology: "React, JavaScript",
+  },
+  {
+    id: 2,
+    name: "Weather App",
+    description: "A weather application using API.",
+    technology: "React, Tailwind CSS",
+  },
+  {
+    id: 3,
+    name: "Job Tracker",
+    description: "An application to manage job applications.",
+    technology: "Python, Django",
+  },
+  {
+    id: 4,
+    name: "Task Manager",
+    description: "An application to manage daily tasks.",
+    technology: "React, CSS",
+  },
+];
+
+export default function Projects() {
+  return (
+    <section id="projects" className="section projects-section">
+      <div className="container">
+        <span className="section-kicker">03 / Selected Work</span>
+        <h2 className="section-heading">Projects that demonstrate my growth.</h2>
+        <div className="projects-grid">
+          {projects.map((project) => (
+            <article key={project.id} className="project-card">
+              <div>
+                <span className="project-index">
+                  PROJECT {String(project.id).padStart(2, "0")}
+                </span>
+                <h3>{project.name}</h3>
+                <p>{project.description}</p>
+              </div>
+              <div className="project-tech">
+                {project.technology.split(", ").map((item) => (
+                  <span key={item}>{item}</span>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
