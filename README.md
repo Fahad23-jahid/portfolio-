@@ -43,3 +43,5 @@ npm run dev
 Open `http://localhost:5173` in a browser.
 
 ### Production Live
+
+Open `https://reliable-squirrel-eb817d.netlify.app/`
