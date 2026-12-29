@@ -25,7 +25,7 @@ export default function Achievements() {
   return (
     <section id="achievements" className="section">
       <div className="container">
-        <span className="section-kicker">04 / Achievements</span>
+        <span className="section-kicker"> Achievements</span>
         <h2 className="section-heading">Competitive milestones.</h2>
         <div className="achievements-grid">
           {achievements.map((achievement) => (

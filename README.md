@@ -44,4 +44,4 @@ Open `http://localhost:5173` in a browser.
 
 ### Live
 
-[View live portfolio](https://reliable-squirrel-eb817d.netlify.app/)
+[View live portfolio](https://keen-pasca-a5e2d1.netlify.app/)

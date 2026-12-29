@@ -2,13 +2,15 @@ export default function Contact() {
   return (
     <section id="contact" className="section">
       <div className="container">
-        <span className="section-kicker">05 / Contact</span>
+        <span className="section-kicker"> Contact</span>
         <h2 className="section-heading">
           Let&apos;s build something together.
         </h2>
         <div className="contact-grid">
           <a className="contact-card" href="mailto:your-email@gmail.com">
-            <span className="contact-icon">@</span>
+            <span className="contact-icon" aria-hidden="true">
+              ✉
+            </span>
             <div>
               <span>Email</span>
               <strong>fferdous321@gmail.com</strong>
@@ -20,7 +22,9 @@ export default function Contact() {
             target="_blank"
             rel="noreferrer"
           >
-            <span className="contact-icon">in</span>
+            <span className="contact-icon contact-linkedin" aria-hidden="true">
+              in
+            </span>
             <div>
               <span>LinkedIn</span>
               <strong>Connect on LinkedIn</strong>
@@ -32,14 +36,20 @@ export default function Contact() {
             target="_blank"
             rel="noreferrer"
           >
-            <span className="contact-icon">GH</span>
+            <span className="contact-icon" aria-hidden="true">
+              <svg className="contact-github-mark" viewBox="0 0 19 19">
+                <use href="/icons.svg#github-icon" />
+              </svg>
+            </span>
             <div>
               <span>GitHub</span>
               <strong>View my repositories</strong>
             </div>
           </a>
           <div className="contact-card">
-            <span className="contact-icon">BD</span>
+            <span className="contact-icon" aria-hidden="true">
+              ⌖
+            </span>
             <div>
               <span>Location</span>
               <strong>Sylhet, Bangladesh</strong>
