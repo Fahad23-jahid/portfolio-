@@ -5,7 +5,7 @@ const achievements = [
     organizer: "Metropolitan University",
   },
   {
-    title: "Top 10 Team",
+    title: "Top 20 Team",
     competition: "National Ideathon Competition",
     organizer: "CSE Society, Metropolitan University",
   },

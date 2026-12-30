@@ -4,28 +4,37 @@ const projects = [
     name: "Bank Management System",
     description: "A simple banking application using React.",
     technology: "React, JavaScript",
-    github: "https://github.com/Fahad23-jahid?tab=repositories",
+    github: "https://github.com/Fahad23-jahid/Bank-Management-System.git",
   },
   {
     id: 2,
     name: "Weather App",
     description: "A weather application using API.",
     technology: "React, Tailwind CSS",
-    github: "https://github.com/Fahad23-jahid?tab=repositories",
+    github:
+      "https://github.com/Fahad23-jahid/A-Basic-Weather-Checker-Using-React.js.git",
   },
   {
     id: 3,
     name: "Job Tracker",
     description: "An application to manage job applications.",
     technology: "Python, Django",
-    github: "https://github.com/Fahad23-jahid?tab=repositories",
+    github: "https://github.com/Fahad23-jahid/django-basic-project.git",
   },
   {
     id: 4,
     name: "Task Manager",
     description: "An application to manage daily tasks.",
     technology: "React, CSS",
-    github: "https://github.com/Fahad23-jahid?tab=repositories",
+    github: "https://github.com/Fahad23-jahid/Student-management-system-.git",
+  },
+  {
+    id: 5,
+    name: "ECOMMERCE ",
+    description:
+      "A REST API project demonstrating backend development and API design.",
+    technology: "REST API, Backend Development",
+    github: "https://github.com/Fahad23-jahid/RESTAPI-.git",
   },
 ];
 
